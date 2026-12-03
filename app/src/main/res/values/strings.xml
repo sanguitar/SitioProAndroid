@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SítioPro</string>
+    <string name="login_title">Bem-vindo ao SítioPro</string>
+    <string name="login_placeholder_description">A autenticação será implementada na próxima etapa.</string>
+    <string name="login_continue">Entrar no modo demonstração</string>
+    <string name="home_title">Início</string>
+    <string name="home_placeholder_description">A fundação do aplicativo está pronta.</string>
+</resources>
+
