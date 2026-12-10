@@ -2,8 +2,24 @@
 <resources>
     <string name="app_name">SítioPro</string>
     <string name="login_title">Bem-vindo ao SítioPro</string>
-    <string name="login_placeholder_description">A autenticação será implementada na próxima etapa.</string>
-    <string name="login_continue">Entrar no modo demonstração</string>
+    <string name="login_description">Entre para acessar a operação do sítio.</string>
+    <string name="login_field">Login</string>
+    <string name="password_field">Senha</string>
+    <string name="show_password">Mostrar</string>
+    <string name="hide_password">Ocultar</string>
+    <string name="login_submit">Entrar</string>
+    <string name="login_error_required">Informe login e senha.</string>
+    <string name="login_error_credentials">Login ou senha inválidos.</string>
+    <string name="login_error_forbidden">Seu usuário não possui permissão para acessar o aplicativo.</string>
+    <string name="login_error_rate_limited">Muitas tentativas. Aguarde um pouco e tente novamente.</string>
+    <string name="login_error_network">Sem conexão com o SítioPro. Verifique a rede e tente novamente.</string>
+    <string name="login_error_timeout">O servidor demorou para responder. Tente novamente.</string>
+    <string name="login_error_server">O SítioPro está indisponível agora.</string>
+    <string name="login_error_invalid_response">A resposta do servidor não pôde ser processada.</string>
+    <plurals name="login_error_rate_limited_seconds">
+        <item quantity="one">Muitas tentativas. Tente novamente em %1$d segundo.</item>
+        <item quantity="other">Muitas tentativas. Tente novamente em %1$d segundos.</item>
+    </plurals>
     <string name="home_title">Início</string>
     <string name="home_placeholder_description">A fundação do aplicativo está pronta.</string>
 </resources>

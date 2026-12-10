@@ -13,7 +13,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             SitioProTheme {
-                AppNavigation()
+                AppNavigation(container = (application as SitioProApplication).container)
             }
         }
     }
